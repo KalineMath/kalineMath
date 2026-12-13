@@ -1,18 +1,29 @@
-### Olá!
-Possuo **licenciatura em Matemática**, **mestrado em Engenharia de Petróleo** e **Bacharelado em Ciência e Tecnologia - Mecatrônica** pela Universidade Federal do Rio Grande do Norte (UFRN). Atualmente estou cursando graduação em **Engenharia Mecatrônica** (UFRN) e **Especialização em Visão Computacional** pelo Sigmoidal. As principais áreas de interesse são: 
-**Machine Learning, Deep Learning, Robótica e Visão Computacional**. 
+# Olá, eu sou a Kaline 👋
 
-### Redes Sociais
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaline-souza/)
-[![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://professorakalinesouza.blogspot.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kalinesouza___/?igsh=eW14N3U4aW5xb3k0&utm_source=qr)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](kaline.souza.079@ufrn.edu.br)
+Professora de Matemática, mestre em Ciência e Engenharia de Petróleo e graduanda em Engenharia Mecatrônica na UFRN, em Natal/RN.
 
-### Aprendendo:
+No mestrado, trabalhei com **aprendizado por reforço** aplicado à tomada de decisão em campos de petróleo. Hoje, meus interesses são Matemática, inteligência artificial, robótica educacional e ensino com tecnologia.
 
-<div>
-<img align="center" alt="Kaline-py" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"/>  
-<img align="center" alt="Kaline-cv" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg"/> 
-<img align="center" alt="Kaline-pth" height="80" width="90" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original-wordmark.svg"/>
-</div>
+## O que estou construindo agora
 
+- 🐍 Python do zero, com projetos pequenos e documentados — este perfil vai crescer junto comigo
+- 🌎 Inglês, passo a passo, para pesquisa e trabalho remoto
+- 🤖 Ideias que unem Matemática, IA e educação
+
+> Este é um perfil em construção: cada repositório novo aqui é um projeto real de estudo, com o que aprendi explicado no README.
+
+---
+
+# Hi, I'm Kaline 👋
+
+Mathematics teacher, master's degree in Petroleum Science and Engineering, and Mechatronics Engineering undergraduate at UFRN, in Natal, Brazil.
+
+In my master's research, I worked with **reinforcement learning** applied to decision-making in oil fields. Today, my interests are Mathematics, artificial intelligence, educational robotics, and technology in teaching.
+
+## What I'm building now
+
+- 🐍 Python from scratch, with small, documented projects — this profile grows with me
+- 🌎 English, step by step, for research and remote work
+- 🤖 Ideas connecting Mathematics, AI, and education
+
+> This profile is a work in progress: every new repository here is a real study project, with what I learned explained in its README.
