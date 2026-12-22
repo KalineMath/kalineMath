@@ -19,6 +19,6 @@ Graduada em Matemática, mestrado em Engenharia de Petróleo (trabalhei com Apre
 
 - 👁️ Visão Computacional com OpenCV — projetos documentados, um de cada vez
 - 🐍 Python, com projetos pequenos e explicados no README
-- 🤖 Ideias que unem Matemática, IA, Robótica e educação
+- 🤖 Ideias que unem Matemática, IA e Robótica
 
 > Este é um perfil em construção: cada repositório novo aqui é um projeto real de estudo, com o que aprendi explicado no README.
