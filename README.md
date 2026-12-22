@@ -1,6 +1,6 @@
 # Olá, eu sou a Kaline 👋
 
-Graduada em Matemática, mestrado em Engenharia de Petróleo (trabalhei com Aprendizado Por Reforço) e bacharelado em Ciências e Tecnologia pela Universidade Federal do Rio Grande do Norte (UFRN). Atualmente cursando Engenharia Mecatrônica e uma Especialização em Visão Computacional pelo Sigmoidal. As principais áreas de interesse são Matemática, Robótica, Aprendizado de Máquina e Visão Computacional.
+Graduada em Matemática, mestrado em Engenharia de Petróleo (trabalhei com Aprendizado Por Reforço) e bacharelado em Ciências e Tecnologia pela Universidade Federal do Rio Grande do Norte (UFRN). Atualmente cursando Engenharia Mecatrônica e uma Especialização em Visão Computacional pelo Sigmoidal. As principais áreas de interesse são **Matemática, Robótica, Aprendizado de Máquina e Visão Computacional.**
 
 ## Redes Sociais
 
